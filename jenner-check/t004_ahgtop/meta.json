@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ahgtop",
+  "source_file": "core.sas",
+  "source_blob_sha": "15dc1931e819c7d70ce3022c9724412e808ef77b",
+  "source_commit": "e9bdff351bcb68c18aca902fab8fa859c3f1eb78",
+  "notes": "core.sas shipped unmodified; appended a caller exercising AHGtop (PROC SQL-based top-N selector) against a small inline 6-row score table, requesting the top 3 rows by score descending."
+}

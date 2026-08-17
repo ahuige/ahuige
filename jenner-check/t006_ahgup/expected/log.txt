@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA class
+
+
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote class (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(AHGBLANK):   1
+MPRINT(AHGCOUNT):   3
+MPRINT(AHGUP):   /repo/jenner-check
+MPRINT(AHGBLANK):   0
+MPRINT(AHGCOUNT):   3
+MPRINT(AHGUP):   /repo
+MPRINT(AHGPOS):   13
+MPRINT(AHGPOS):   0
+MPRINT(AHGIN):   index(left(trim(upcase(txt))),left(trim(upcase('toolkit'))))
+MPRINT(AHGIN):   index(left(trim(upcase(txt))),left(trim(upcase('cobol'))))
+NOTE: UP_ONE=/repo/jenner-check
+NOTE: UP_TWO=/repo
+NOTE: POS_FOUND=13
+NOTE: POS_NOTFOUND=0
+NOTE: DATA _null_
+
+IN_MATCH=yes
+IN_NOMATCH=no
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

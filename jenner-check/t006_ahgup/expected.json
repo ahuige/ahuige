@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T07:55:00Z",
+  "_captured_run_id": "r_8af794b491c54471ad3d29e6c4db9c0a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "UP_ONE=/repo/jenner-check",
+    "UP_TWO=/repo",
+    "POS_FOUND=13",
+    "POS_NOTFOUND=0",
+    "IN_MATCH=yes",
+    "IN_NOMATCH=no"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

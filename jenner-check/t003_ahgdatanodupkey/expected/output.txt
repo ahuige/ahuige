@@ -1,0 +1,11 @@
+                                   AHGdatanodupkey output (dedup on name grade score)
+
+ name  grade  score
+Alice  A         91
+Bob    B         82
+Bob    C         71
+Carol  A         95
+Dave   B         88
+
+                                   AHGdatanodupkey output (dedup on name grade score)
+
