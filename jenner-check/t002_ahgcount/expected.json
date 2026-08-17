@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T07:24:00Z",
+  "_captured_run_id": "r_0c9f447837064a39b1698a0553a3a7fa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "COUNT_DEFAULT_DLM=4",
+    "COUNT_SINGLE=1",
+    "COUNT_COMMA_DLM=5",
+    "COUNT_DATASTEP=3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

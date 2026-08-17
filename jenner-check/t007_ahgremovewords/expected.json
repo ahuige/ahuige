@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T08:02:00Z",
+  "_captured_run_id": "r_8d65ff384a0a46e9a05a8ab76d695980",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "REMOVED=alpha gamma",
+    "REMOVED_NONE_MATCH=alpha beta gamma",
+    "REMOVED_CASE_INSENSITIVE=Beta Gamma",
+    "ADDED=alpha beta gamma delta",
+    "ADDED_SKIP_DUP=alpha beta gamma"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

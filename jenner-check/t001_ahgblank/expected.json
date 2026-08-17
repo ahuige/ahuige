@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T07:20:00Z",
+  "_captured_run_id": "r_8094984fd59049c69337dff1757da675",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "AHGBLANK_EMPTY=1",
+    "AHGBLANK_SPACE=0",
+    "AHGBLANK_VALUE=0",
+    "AHG0_ON_EMPTY=missing-branch-fired",
+    "AHG1_ON_VALUE=present-branch-fired",
+    "AHGBLANK_DATASTEP_EMPTY=yes"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

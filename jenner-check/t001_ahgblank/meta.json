@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ahgblank",
+  "source_file": "core.sas",
+  "source_blob_sha": "15dc1931e819c7d70ce3022c9724412e808ef77b",
+  "source_commit": "e9bdff351bcb68c18aca902fab8fa859c3f1eb78",
+  "notes": "core.sas shipped unmodified (172-macro personal utility library, no external libname/include dependencies); appended a caller exercising AHGblank (blank-string test) and its ksh-style wrappers ahg0/ahg1, in both open code and a data step."
+}

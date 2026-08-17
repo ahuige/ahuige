@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T07:28:00Z",
+  "_captured_run_id": "r_0fcb47674fc04200b30c8fb78f9e45e5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "2 duplicate observations were deleted.",
+    "Wrote work.students_dedup (5 rows, 3 columns).",
+    "NODUP_OBS=5"
+  ],
+  "output_contains": [
+    "Alice  A         91",
+    "Bob    B         82",
+    "Carol  A         95"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

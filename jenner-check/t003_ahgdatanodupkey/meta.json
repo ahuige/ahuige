@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ahgdatanodupkey",
+  "source_file": "core.sas",
+  "source_blob_sha": "15dc1931e819c7d70ce3022c9724412e808ef77b",
+  "source_commit": "e9bdff351bcb68c18aca902fab8fa859c3f1eb78",
+  "notes": "core.sas shipped unmodified; appended a caller exercising AHGdatanodupkey (PROC SORT NODUPKEY wrapper) against a small inline 7-row roster with 2 exact duplicate rows, then prints the deduplicated result and reads the row count back via AHGnobs."
+}

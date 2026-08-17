@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA class
+
+
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote class (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.scores
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote work.scores (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.top3 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA work.top3
+
+
+NOTE: Read 3 rows from work.top3.
+NOTE: Wrote work.top3 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.top3
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

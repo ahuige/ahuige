@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-17T07:37:00Z",
+  "_captured_run_id": "r_251d9353c2c54eec92be0ec8a8da8752",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "ODS OUTPUT: ONEWAYFREQS -> work.survey_freq",
+    "PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "output_contains": [
+    "Yes            4    50.00     4 (50.0 )",
+    "No             3    37.50     3 (37.5 )",
+    "Maybe          1    12.50     1 (12.5 )"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

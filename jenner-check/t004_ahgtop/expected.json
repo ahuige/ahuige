@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T07:33:00Z",
+  "_captured_run_id": "r_528875080f984b0891e4bf1cbbfa1d21",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Table work.top3 created.",
+    "Wrote work.top3 (3 rows, 2 columns).",
+    "PROC PRINT completed: 3 observations printed, 2 variables"
+  ],
+  "output_contains": [
+    "Frank     99",
+    "Carol     95",
+    "Alice     91"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

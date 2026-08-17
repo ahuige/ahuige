@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ahgup",
+  "source_file": "core.sas",
+  "source_blob_sha": "15dc1931e819c7d70ce3022c9724412e808ef77b",
+  "source_commit": "e9bdff351bcb68c18aca902fab8fa859c3f1eb78",
+  "notes": "core.sas shipped unmodified; appended a caller exercising AHGup (walk a path up N directory levels), AHGpos (case-insensitive substring position), and AHGin (generates an index()-based containment test used inside a data step)."
+}

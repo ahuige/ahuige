@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA class
+
+
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote class (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(AHGCOUNT):   4
+MPRINT(AHGCOUNT):   2
+MPRINT(AHGREMOVEWORDS):   alpha gamma
+MPRINT(AHGCOUNT):   3
+MPRINT(AHGCOUNT):   1
+MPRINT(AHGREMOVEWORDS):   alpha beta gamma
+MPRINT(AHGCOUNT):   3
+MPRINT(AHGCOUNT):   1
+MPRINT(AHGREMOVEWORDS):   Beta Gamma
+MPRINT(AHGCOUNT):   2
+MPRINT(AHGCOUNT):   2
+MPRINT(AHGREMOVEWORDS):   alpha beta
+MPRINT(AHGADDWORDS):   alpha betaSPgamma delta
+MPRINT(AHGCOUNT):   2
+MPRINT(AHGCOUNT):   2
+MPRINT(AHGREMOVEWORDS):   alpha
+MPRINT(AHGADDWORDS):   alphaSPbeta gamma
+NOTE: REMOVED=alpha gamma
+NOTE: REMOVED_NONE_MATCH=alpha beta gamma
+NOTE: REMOVED_CASE_INSENSITIVE=Beta Gamma
+NOTE: ADDED=alpha beta gamma delta
+NOTE: ADDED_SKIP_DUP=alpha beta gamma
